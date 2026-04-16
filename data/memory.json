@@ -1,0 +1,14 @@
+{
+    "test_user": {
+        "preferred_brands": [
+            "Apple",
+            "Samsung"
+        ]
+    },
+    "guest": {
+        "preferred_brands": [
+            "Samsung"
+        ],
+        "last_budget": 50000
+    }
+}

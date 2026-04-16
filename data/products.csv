@@ -1,0 +1,71 @@
+id,category,name,brand,price,rating,specs
+1,phone,iPhone 15 Pro Max,Apple,159900,4.9,A17 Pro Bionic|8GB RAM|256GB Storage|Titanium Build|5x Optical Zoom Camera|Excellent Battery
+2,phone,iPhone 15 Pro,Apple,134900,4.8,A17 Pro Bionic|8GB RAM|128GB Storage|Titanium Build|ProMotion 120Hz
+3,phone,iPhone 15,Apple,79900,4.7,A16 Bionic|6GB RAM|128GB Storage|Dynamic Island|48MP Camera
+4,phone,iPhone 14,Apple,65900,4.6,A15 Bionic|6GB RAM|128GB Storage|Super Retina XDR Display
+5,phone,iPhone 13,Apple,52900,4.5,A15 Bionic|4GB RAM|128GB Storage|Value iOS Phone
+6,phone,Samsung Galaxy S24 Ultra,Samsung,129999,4.9,Snapdragon 8 Gen 3|12GB RAM|256GB Storage|Titanium|S-Pen
+7,phone,Samsung Galaxy S24,Samsung,79999,4.7,Exynos 2400|8GB RAM|256GB Storage|Galaxy AI|Compact
+8,phone,Samsung Galaxy S23 Ultra,Samsung,109999,4.8,Snapdragon 8 Gen 2|12GB RAM|256GB Storage|100x Space Zoom|S-Pen
+9,phone,Samsung Galaxy S23,Samsung,64999,4.6,Snapdragon 8 Gen 2|8GB RAM|128GB Storage|Compact Flagship
+10,phone,Samsung Galaxy Z Fold 5,Samsung,154999,4.7,Snapdragon 8 Gen 2|12GB RAM|256GB Storage|Foldable Main Display|Productivity
+11,phone,Samsung Galaxy Z Flip 5,Samsung,99999,4.6,Snapdragon 8 Gen 2|8GB RAM|256GB Storage|Compact Foldable|Flex Mode
+12,phone,Samsung Galaxy A54 5G,Samsung,38999,4.4,Exynos 1380|8GB RAM|256GB Storage|Good Battery|IP67 Water Resistant
+13,phone,Samsung Galaxy M34 5G,Samsung,18999,4.2,Exynos 1280|6GB RAM|128GB Storage|6000mAh Massive Battery
+14,phone,Google Pixel 8 Pro,Google,106999,4.7,Tensor G3|12GB RAM|128GB Storage|Best AI Camera|7 Years OS Updates
+15,phone,Google Pixel 8,Google,75999,4.6,Tensor G3|8GB RAM|128GB Storage|Compact AI Phone
+16,phone,Google Pixel 7a,Google,43999,4.5,Tensor G2|8GB RAM|128GB Storage|Best Midrange Camera|Stock Android
+17,phone,OnePlus 12,OnePlus,64999,4.7,Snapdragon 8 Gen 3|12GB RAM|256GB Storage|Hasselblad Camera|100W Fast Charging
+18,phone,OnePlus 12R,OnePlus,39999,4.6,Snapdragon 8 Gen 2|8GB RAM|128GB Storage|Flagship Killer|Gaming Phone
+19,phone,OnePlus 11R,OnePlus,32999,4.5,Snapdragon 8+ Gen 1|8GB RAM|128GB Storage|Alert Slider|Gaming Phone
+20,phone,OnePlus Nord CE 3 Lite,OnePlus,19999,4.3,Snapdragon 695|8GB RAM|128GB Storage|108MP Camera|Budget Value
+21,phone,OnePlus Nord 3 5G,OnePlus,33999,4.4,Dimensity 9000|8GB RAM|128GB Storage|Fluid AMOLED Display
+22,phone,Xiaomi 14,Xiaomi,69999,4.8,Snapdragon 8 Gen 3|12GB RAM|512GB Storage|Leica Optics|Compact Flagship
+23,phone,Redmi Note 13 Pro+ 5G,Xiaomi,31999,4.5,Dimensity 7200 Ultra|8GB RAM|256GB Storage|Curved Display|200MP Camera
+24,phone,Redmi Note 13 5G,Xiaomi,17999,4.3,Dimensity 6080|6GB RAM|128GB Storage|Budget All-rounder
+25,phone,Poco X6 Pro,Xiaomi,26999,4.6,Dimensity 8300 Ultra|8GB RAM|256GB Storage|Extreme Gaming Performance
+26,phone,Poco M6 Pro 5G,Xiaomi,10999,4.1,Snapdragon 4 Gen 2|4GB RAM|128GB Storage|Entry Level 5G
+27,phone,Nothing Phone (2),Nothing,39999,4.6,Snapdragon 8+ Gen 1|8GB RAM|128GB Storage|Glyph Interface|Nothing OS
+28,phone,Nothing Phone (2a),Nothing,23999,4.5,Dimensity 7200 Pro|8GB RAM|128GB Storage|Unique Design|Clean UI
+29,phone,Motorola Edge 50 Pro,Motorola,31999,4.6,Snapdragon 7 Gen 3|8GB RAM|256GB Storage|Pantone Validated Colors|125W Charging
+30,phone,Motorola Moto G84 5G,Motorola,18999,4.4,Snapdragon 695|12GB RAM|256GB Storage|Vegan Leather|Stock Android Experience
+31,laptop,MacBook Pro 16 M3 Max,Apple,349900,4.9,M3 Max|36GB RAM|1TB SSD|Liquid Retina XDR|Professional Video Editing
+32,laptop,MacBook Pro 14 M3 Pro,Apple,199900,4.8,M3 Pro|18GB RAM|512GB SSD|Mini-LED Display|Pro Performance
+33,laptop,MacBook Air 15 M3,Apple,134900,4.8,M3 Chip|8GB RAM|256GB SSD|Thin and Light|Large Display
+34,laptop,MacBook Air 13 M2,Apple,99900,4.7,M2 Chip|8GB RAM|256GB SSD|Fanless Design|All-day Battery
+35,laptop,MacBook Air 13 M1,Apple,74900,4.6,M1 Chip|8GB RAM|256GB SSD|Value Mac|Student Laptop
+36,laptop,Dell XPS 14 (2024),Dell,169990,4.7,Core Ultra 7|16GB RAM|512GB SSD|OLED Touch|Premium Aluminum Build
+37,laptop,Dell Inspiron 15,Dell,49990,4.2,Core i5 12th Gen|8GB RAM|512GB SSD|Backlit Keyboard|Office and Student Use
+38,laptop,Alienware m16 R2,Dell,189990,4.8,Core Ultra 9|32GB RAM|1TB SSD|RTX 4070|High-End Gaming Laptop
+39,laptop,Lenovo ThinkPad X1 Carbon Gen 11,Lenovo,145990,4.8,Core i7 13th Gen|16GB RAM|512GB SSD|Business Class|Legendary Keyboard
+40,laptop,Lenovo IdeaPad Slim 3,Lenovo,38990,4.3,Core i3 12th Gen|8GB RAM|512GB SSD|Entry Level|Budget Office Use
+41,laptop,Lenovo LOQ 15 Gaming,Lenovo,79990,4.6,Core i5 13th Gen|16GB RAM|512GB SSD|RTX 4050|Budget Gaming Laptop
+42,laptop,Lenovo Legion Pro 5i,Lenovo,149990,4.7,Core i7 14th Gen|16GB RAM|1TB SSD|RTX 4060|Esports Gaming
+43,laptop,HP Spectre x360 14,HP,139990,4.7,Core Ultra 7|16GB RAM|1TB SSD|2-in-1 Convertible|Stylus Included
+44,laptop,HP Pavilion 14,HP,58990,4.4,Ryzen 5 7000 Series|16GB RAM|512GB SSD|Student laptop|Good Battery
+45,laptop,HP Victus 15,HP,64990,4.4,Ryzen 5 5600H|8GB RAM|512GB SSD|RTX 3050|Casual Gaming
+46,laptop,HP Omen 16,HP,119990,4.6,Core i7 13th Gen|16GB RAM|1TB SSD|RTX 4060|Premium Gaming
+47,laptop,Asus ROG Zephyrus G14 (2024),Asus,174990,4.9,Ryzen 9 8000 Series|32GB RAM|1TB SSD|RTX 4070|Thin Gaming Flagship
+48,laptop,Asus TUF Gaming F15,Asus,69990,4.5,Core i5 11th Gen|16GB RAM|512GB SSD|RTX 3050|Tough Build Gaming
+49,laptop,Asus Zenbook 14 OLED,Asus,96990,4.7,Core Ultra 5|16GB RAM|512GB SSD|OLED Display|Super Light Weight
+50,laptop,Acer Predator Helios Neo 16,Acer,109990,4.6,Core i7 13th Gen|16GB RAM|1TB SSD|RTX 4050|Esports Capability
+51,laptop,Acer Nitro V 15,Acer,76990,4.5,Core i5 13th Gen|16GB RAM|512GB SSD|RTX 4050|Aggressive Pricing Gaming
+52,laptop,Acer Swift Go 14,Acer,64990,4.4,Core i5 13th Gen|16GB RAM|512GB SSD|OLED Display|Affordable Thin & Light
+53,tablet,iPad Pro 12.9 M2,Apple,112900,4.9,M2 Chip|8GB RAM|128GB Storage|Mini-LED |Apple Pencil Hover
+54,tablet,iPad Air 5th Gen M1,Apple,59900,4.8,M1 Chip|8GB RAM|64GB Storage|Best UI|Pro Performance
+55,tablet,iPad 10th Gen,Apple,39900,4.5,A14 Bionic|4GB RAM|64GB Storage|USB-C|Landscape Camera
+56,tablet,Samsung Galaxy Tab S9 Ultra,Samsung,108999,4.9,Snapdragon 8 Gen 2|12GB RAM|256GB Storage|14.6 inch AMOLED|IP68 Water Resistant
+57,tablet,Samsung Galaxy Tab S9 FE,Samsung,36999,4.6,Exynos 1380|6GB RAM|128GB Storage|S-Pen Included|Midrange Tablet
+58,tablet,Xiaomi Pad 6,Xiaomi,26999,4.5,Snapdragon 870|8GB RAM|256GB Storage|144Hz Display|Value Content Consumption
+59,smartwatch,Apple Watch Ultra 2,Apple,89900,4.8,S9 SiP|Brightest Display|Titanium Case|Long Battery Form|Precision GPS
+60,smartwatch,Apple Watch Series 9,Apple,41900,4.7,S9 SiP|Double Tap Gesture|Blood Oxygen|ECG
+61,smartwatch,Apple Watch SE 2nd Gen,Apple,29900,4.6,S8 SiP|Fitness Tracker|Crash Detection|iOS Companion
+62,smartwatch,Samsung Galaxy Watch 6 Classic,Samsung,36999,4.6,Exynos W930|Rotating Bezel|Sleep Coaching|Body Composition
+63,smartwatch,Samsung Galaxy Watch 4,Samsung,12999,4.4,Exynos W920|Wear OS|Affordable Smartwatch|Heart Rate
+64,smartwatch,Garmin Forerunner 265,Garmin,43990,4.8,AMOLED Display|Advanced Running Metrics|Multisport|Insane Battery Life
+65,headphone,Sony WH-1000XM5,Sony,29990,4.8,Over-Ear|Industry Leading Active Noise Canceling|30 Hr Battery|Comfortable
+66,headphone,Apple AirPods Pro 2nd Gen,Apple,24900,4.8,In-Ear|Excellent ANC|Spatial Audio|MagSafe Case|USB-C
+67,headphone,Bose QuietComfort Ultra,Bose,35900,4.7,Over-Ear|World Class ANC|Immersive Audio|Premium Design
+68,headphone,Samsung Galaxy Buds 2 Pro,Samsung,15999,4.6,In-Ear|24-bit Hi-Fi|Intelligent ANC|Comfortable Fit
+69,headphone,Nothing Ear (2),Nothing,9999,4.4,In-Ear|Transparent Design|Personalized Sound ANC|Lightweight
+70,headphone,Sony WF-1000XM5,Sony,24990,4.7,In-Ear|Best In-Ear ANC|Hi-Res Audio|Compact Buds
