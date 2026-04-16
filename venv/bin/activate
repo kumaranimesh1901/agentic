@@ -37,7 +37,7 @@ deactivate () {
 # unset irrelevant variables
 deactivate nondestructive
 
-VIRTUAL_ENV="/Users/animesh/Documents/agentic code/multi_agent_ecommerce/venv"
+VIRTUAL_ENV="/Users/animesh/Documents/Agentic/multi_agent_ecommerce/venv"
 export VIRTUAL_ENV
 
 _OLD_VIRTUAL_PATH="$PATH"

@@ -29,7 +29,7 @@ end
 # Unset irrelevant variables.
 deactivate nondestructive
 
-set -gx VIRTUAL_ENV "/Users/animesh/Documents/agentic code/multi_agent_ecommerce/venv"
+set -gx VIRTUAL_ENV "/Users/animesh/Documents/Agentic/multi_agent_ecommerce/venv"
 
 set -gx _OLD_VIRTUAL_PATH $PATH
 set -gx PATH "$VIRTUAL_ENV/bin" $PATH
